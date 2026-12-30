@@ -28,7 +28,7 @@ import java.util.stream.Stream;
  * 每个目录下有一个 MEMORY.md 索引文件，用一行指针格式 `- [Title](file.md) — description`
  * 汇总该目录下的所有记忆。
  */
-public class /MemoryManager {
+public class MemoryManager {
 
     /** MEMORY.md 索引文件名 */
     private static final String ENTRYPOINT_NAME = "MEMORY.md";
